@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.1" />
+  </ItemGroup>
+
+  <!-- Exclude test files placed under Tests from the main project compile items -->
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs" />
+    <!-- Exclude the test project folder we created so test source files aren't compiled into the main app -->
+    <Compile Remove="MySafeVault.Tests\**\*.cs" />
+  </ItemGroup>
+
+</Project>

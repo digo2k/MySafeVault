@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "dgSpecHash": "Tu+9HPzPTUI=",
+  "success": true,
+  "projectFilePath": "c:\\DEV\\Projects\\dotNET\\MySafeVault\\Tests\\MySafeVault.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\digo2k\\.nuget\\packages\\microsoft.codecoverage\\17.9.0\\microsoft.codecoverage.17.9.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\microsoft.net.test.sdk\\17.9.0\\microsoft.net.test.sdk.17.9.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.9.0\\microsoft.testplatform.objectmodel.17.9.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\microsoft.testplatform.testhost\\17.9.0\\microsoft.testplatform.testhost.17.9.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\netstandard.library\\2.0.0\\netstandard.library.2.0.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\nunit\\3.14.0\\nunit.3.14.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\nunit3testadapter\\4.6.0\\nunit3testadapter.4.6.0.nupkg.sha512",
+    "C:\\Users\\digo2k\\.nuget\\packages\\system.reflection.metadata\\1.6.0\\system.reflection.metadata.1.6.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "MySafeVault.Tests depende de NUnit (>= 3.13.4) mas NUnit 3.13.4 não foi encontrado. NUnit 3.14.0 foi resolvido.",
+      "projectPath": "c:\\DEV\\Projects\\dotNET\\MySafeVault\\Tests\\MySafeVault.Tests.csproj",
+      "warningLevel": 1,
+      "filePath": "c:\\DEV\\Projects\\dotNET\\MySafeVault\\Tests\\MySafeVault.Tests.csproj",
+      "libraryId": "NUnit",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "MySafeVault.Tests depende de NUnit3TestAdapter (>= 4.5.1) mas NUnit3TestAdapter 4.5.1 não foi encontrado. NUnit3TestAdapter 4.6.0 foi resolvido.",
+      "projectPath": "c:\\DEV\\Projects\\dotNET\\MySafeVault\\Tests\\MySafeVault.Tests.csproj",
+      "warningLevel": 1,
+      "filePath": "c:\\DEV\\Projects\\dotNET\\MySafeVault\\Tests\\MySafeVault.Tests.csproj",
+      "libraryId": "NUnit3TestAdapter",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}
